@@ -87,7 +87,7 @@ Minimal CSS is provided to style the skip link and navigation message.
 
 ```diff
 /* app/app.ts */
-+ import 'ember-a11y-refocus/styles/navigation-narrator.css';
++ import 'ember-a11y-refocus/styles.css';
 +
 import Application from '@ember/application';
 import loadInitializers from 'ember-load-initializers';
@@ -112,7 +112,7 @@ If your build tool resolves node module paths (e.g. Vite), the full specifier wo
 
 ```scss
 /* app/styles/app.scss */
-@use "ember-a11y-refocus/styles/navigation-narrator.css";
+@use "ember-a11y-refocus/styles.css";
 ```
 
 For classic Ember apps using `ember-cli-sass`, add the path to `includePaths`:
