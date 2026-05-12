@@ -29,6 +29,7 @@
     },
     "./addon-main.js": "./addon-main.cjs",
     "./*.css": "./dist/*.css",
+    "./styles.css": "./dist/styles/navigation-narrator.css",
     "./*": {
       "types": "./declarations/*.d.ts",
       "default": "./dist/*.js"
