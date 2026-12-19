@@ -1,0 +1,7 @@
+# Unlabeled Changes
+
+* `ember-a11y-refocus`
+  * [#441](https://github.com/ember-a11y/ember-a11y-refocus/pull/441) Widen Node Range ([@jrjohnson](https://github.com/jrjohnson))
+
+
+*Cannot plan release until the above changes are labeled*.
